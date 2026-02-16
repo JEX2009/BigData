@@ -1,0 +1,5 @@
+pandas
+scikit-learn
+tensorflow
+
+#usar pip install -r requirements.txt
